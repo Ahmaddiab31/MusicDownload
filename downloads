@@ -1,0 +1,1820 @@
+    
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8"/>
+
+<meta name="viewport" content="width=device-width, initial-scale = 1.0"/>
+
+<title>Слушать mp3 музыку бесплатно без регистрации</title>
+    
+    <meta name="description" content="На нашем сайте вы найдете большое количество сборников песен, исполнителей, хитов, новинок 2025. Слушай и скачивай песни mp3 онлайн бесплатно на muzika.fun!"/>
+
+
+
+
+
+<link href="/build/bundle-b08c116d32dcae07f491.css" as="style" rel="stylesheet preload">
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap&subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">
+
+
+<link rel="icon" type="image/x-icon" href="/favicon.ico"/>
+<link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#006bce" />
+
+    <meta property="og:title" content="Слушать mp3 музыку бесплатно без регистрации"/>
+<meta property="og:description" content="На нашем сайте вы найдете большое количество сборников песен, исполнителей, хитов, новинок 2025. Слушай и скачивай песни mp3 онлайн бесплатно на muzika.fun!"/>
+<meta property="og:url" content="https://w1.muzika.fun/?quot="/>
+    <meta property="og:site_name" content="Muzika.fun" />
+
+            <meta property="og:type" content="website"/>
+    
+    <meta property="og:image" content="/images/empty_image.png"/>
+    <meta property="og:image:url" content="/images/empty_image.png"/>
+    <meta property="og:image:width" content="500" />
+    <meta property="og:image:height" content="500" />
+
+
+    <script src="https://cdn.ravenjs.com/3.19.1/raven.min.js" crossorigin="anonymous"></script>
+    <script>Raven.config('https://0f4d6a1b83cb4c4f937652a4eb7c664e@muzika.fun/sentry/3',
+            {ignoreErrors: ['ya_global', 'ym', 'sessionStorage', 'prevAll'],
+                tags: {project: "muzika.fun" }}).install()</script>
+
+
+
+
+
+    <script type="application/ld+json">
+        {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": []
+}    </script>
+
+    
+</head>
+
+
+
+
+
+<body class="
+desktop">
+
+
+<audio id="player" src="" preload type="audio/mp3" class="hide"></audio>
+<div class="messageContainer idx0"><div class="message"></div></div>
+<div class="idxu idx1h">
+    <div class="idx1o">
+        <div class="handler"></div>
+        <div class="idx1p">
+            <div class="idx1q"></div>
+            
+        </div>
+    </div>
+    <div class="idxv">
+        <div class="idxy idxz">
+            <div class="idx17" title="Предыдущая песня"></div>
+            <div class="idx13 control" title="Воспроизведение песни"></div>
+            <div class="idx1b" title="Пауза" style="display:none;"></div>
+            <div class="idx18" title="Следующая песня"></div>
+        </div>
+        <div class="idxy idx10 info">
+            <div class="idx1i">
+                <img src="" alt="">
+            </div>
+            <div class="idx1j">
+                <span class="idx1k"></span>
+                <span class="idx1l"></span>
+            </div>
+            <div class="idx1m"><span class="currentTime"></span> / <span class="idx1w"></span></div>
+        </div>
+        <div class="idxy idxr volume">
+            <div class="idx1d" title="Повторять"></div>
+            <div class="idx1e" title="Перемешать песни"></div>
+            <div class="idx1c" title="Без звука"></div>
+
+
+
+
+
+                            <div class="idx1r">
+                    <div class="idx1s"></div>
+                </div>
+                    </div>
+    </div>
+</div>
+
+
+<header><div class="idxf idx3c">
+    <div id="idxs" class="idxs">
+        
+    
+
+
+
+
+
+<div class="idxa idx2n">
+    <ul class="idx2o" ymTarget="menu-widget">
+
+                    <li class=" idx5">
+                <a href="https://w1.muzika.fun/"  class="menuIcon">
+                    Главная                </a>
+            </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li class="">
+                <a href="https://w1.muzika.fun/genres"  class="starIcon">
+                    Жанры                </a>
+            </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li class="">
+                <a href="https://w1.muzika.fun/artists"  class="singerIcon">
+                    Исполнители                </a>
+            </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li class="">
+                <a href="https://w1.muzika.fun/playlist/albums"  class="albumsIcon">
+                    Альбомы                </a>
+            </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li class="">
+                <a href="https://w1.muzika.fun/radio-online"  class="radioIcon">
+                    Радио-онлайн                </a>
+            </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li class="">
+                <a href="https://w1.muzika.fun/playlist"  class="tracklistIcon">
+                    Сборники                </a>
+            </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </ul>
+</div>
+
+    </div>
+</div>
+<div class="idxf">
+    <div class="idxl idxw">
+    <a href="/">
+        <img src="/images/logo.svg" alt="muzika.fun" width="130" height="40"/>
+    </a>
+</div>
+    <div class="idxg" title="Меню">
+        <span class="idxh idxj"></span>
+        <span class="idxh idxi"></span>
+        <span class="idxh idxk"></span>
+    </div>
+    <div class="idxn idxx" id="idxn">
+    <div class="search-box">
+      <form id="main-search" action="/search" data-search-suggests="/suggest/" autocomplete="off">
+          <input type="search" autocomplete="off" required="required" name="q" value="" id="idxo" placeholder="Поиск музыки" name="search"/>
+          <button class="idxp" title="Начать поиск музыки" type="submit" ymTarget="search-button"></button>
+          <div class="idx1"></div>
+      </form>
+    </div>
+</div>
+</div></header>
+
+
+
+<div class="idxe">
+    <div class="idxf">
+        
+                <main class="idxx">
+            
+<div class="idx3l">
+    
+    <div class="idx3n idx2e">
+        
+
+
+    <div class="idxa">
+                                    <div class="idx2k">
+                                            <h1 class="idx29 idx16">
+                            <a class="widgetLink" href="/playlist/top">Музыкальные сборники</a>
+                        </h1>
+                                        <a href="/playlist/top" class="idx2m">Ещё</a>
+                </div>
+                        <ul class="idx2z idx31 ">
+                                        
+    
+<li data-collection_id="3518">
+    <a class="idx2f" href="/playlist/top/вк" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/413353_medium.jpg" alt="Слушать Популярная музыка ВК">
+        <span class="idx29">Популярная музыка ВК</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="81652">
+    <a class="idx2f" href="/playlist/top/клубняк" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/266073_medium.jpg" alt="Слушать Клубняк 2024-2025">
+        <span class="idx29">Клубняк 2024-2025</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="312848">
+    <a class="idx2f" href="/playlist/top/топ песен 90 х" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/425694_medium.jpg" alt="Слушать Топ песен 90-х">
+        <span class="idx29">Топ песен 90-х</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="4162">
+    <a class="idx2f" href="/playlist/ost/ost the matrix" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/343661_medium.jpg" alt="Слушать Из фильма &quot;Матрица / The Matrix&quot; (1,2,3)">
+        <span class="idx29">Из фильма &quot;Матрица / The Matrix&quot; (1,2,3)</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="285704">
+    <a class="idx2f" href="/playlist/top/100 танцевальных хитов" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/413316_medium.jpg" alt="Слушать 100 танцевальных хитов">
+        <span class="idx29">100 танцевальных хитов</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="314368">
+    <a class="idx2f" href="/playlist/top/100 хитов русского рока" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/355530_medium.jpg" alt="Слушать 100 хитов русского рока">
+        <span class="idx29">100 хитов русского рока</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="3702">
+    <a class="idx2f" href="/playlist/radio/муз тв" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/316788_medium.jpg" alt="Слушать Муз ТВ">
+        <span class="idx29">Муз ТВ</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="2541">
+    <a class="idx2f" href="/playlist/top/ээхх разгуляй" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/250102_medium.jpg" alt="Слушать Ээхх, разгуляй">
+        <span class="idx29">Ээхх, разгуляй</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="3377">
+    <a class="idx2f" href="/playlist/games/из flatout" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/399923_medium.jpg" alt="Слушать Из игры &quot;FlatOut&quot;">
+        <span class="idx29">Из игры &quot;FlatOut&quot;</span>
+    </a>
+</li>                            </ul>
+            </div>
+    </div>
+    <div class="idx3n">
+        <div class="idxa">
+    <div class="idx2k">
+                                    <h2 class="idx29 idx16">
+                    <a class="widgetLink" href="https://w1.muzika.fun/top-100">Популярные треки</a>
+                </h2>
+                                        <a href="https://w1.muzika.fun/top-100" class="idx2m">Ещё</a>
+            </div>
+    <ul class="mainSongs unstyled idx8 songsListen favoriteConf"
+        data-type="tracks"
+                data-top="true"
+        data-like="true"
+    >
+        
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="9464201"
+                data-artist="Icegergert, Zivert"
+        data-title="Банк"
+        data-img="/img/top/444272_small.jpg"
+                    data-duration="177"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Icegergert, Zivert" loading="lazy" src="/img/top/444272_small.jpg">
+            <div class="idx13" data-id="9464201" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDY0LzIwMS85NDY0MjAxLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9464201-icegergert-zivert-bank"
+                   data-trackLink
+                   title="Песня исполнителя Icegergert, Zivert - Банк"
+                   class="idx1l">
+                    Банк                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/icegergert zivert" class="idx1k">
+                            Icegergert, Zivert                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             02:57         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="8963299"
+                data-artist="Pop Mage"
+        data-title="Love Me Like You Do"
+        data-img="/img/top/445876_small.jpg"
+                    data-duration="230"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Pop Mage" loading="lazy" src="/img/top/445876_small.jpg">
+            <div class="idx13" data-id="8963299" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDgvOTYzLzI5OS84OTYzMjk5Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/8963299-pop-mage-love-me-like-you-do"
+                   data-trackLink
+                   title="Песня исполнителя Pop Mage - Love Me Like You Do"
+                   class="idx1l">
+                    Love Me Like You Do                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/pop mage" class="idx1k">
+                            Pop Mage                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:50         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="9494470"
+                data-artist="Radio Tapok"
+        data-title="Сталинград"
+        data-img="/img/top/319099_small.jpg"
+                    data-duration="260"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Radio Tapok" loading="lazy" src="/img/top/319099_small.jpg">
+            <div class="idx13" data-id="9494470" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk0LzQ3MC85NDk0NDcwLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9494470-radio-tapok-stalingrad"
+                   data-trackLink
+                   title="Песня исполнителя Radio Tapok - Сталинград"
+                   class="idx1l">
+                    Сталинград                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/radio tapok" class="idx1k">
+                            Radio Tapok                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             04:20         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="8190836"
+                data-artist="Kamrad"
+        data-title="Be Mine"
+        data-img="/img/top/440138_small.jpg"
+                    data-duration="156"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Kamrad" loading="lazy" src="/img/top/440138_small.jpg">
+            <div class="idx13" data-id="8190836" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDgvMTkwLzgzNi84MTkwODM2Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/8190836-kamrad-be-mine"
+                   data-trackLink
+                   title="Песня исполнителя Kamrad - Be Mine"
+                   class="idx1l">
+                    Be Mine                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/kamrad" class="idx1k">
+                            Kamrad                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             02:36         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="9488367"
+                data-artist="Radio Tapok"
+        data-title="Брестская крепость"
+        data-img="/img/top/319099_small.jpg"
+                    data-duration="224"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Radio Tapok" loading="lazy" src="/img/top/319099_small.jpg">
+            <div class="idx13" data-id="9488367" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDg4LzM2Ny85NDg4MzY3Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9488367-radio-tapok-brestskaya-krepost"
+                   data-trackLink
+                   title="Песня исполнителя Radio Tapok - Брестская крепость"
+                   class="idx1l">
+                    Брестская крепость                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/radio tapok" class="idx1k">
+                            Radio Tapok                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:44         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="9491551"
+                data-artist="Svoboda, Alex Kontsov"
+        data-title="Fallout Eve"
+        data-img="/img/top/445909_small.jpg"
+                    data-duration="172"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Svoboda, Alex Kontsov" loading="lazy" src="/img/top/445909_small.jpg">
+            <div class="idx13" data-id="9491551" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDkxLzU1MS85NDkxNTUxLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9491551-svoboda-alex-kontsov-fallout-eve"
+                   data-trackLink
+                   title="Песня исполнителя Svoboda, Alex Kontsov - Fallout Eve"
+                   class="idx1l">
+                    Fallout Eve                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/svoboda alex kontsov" class="idx1k">
+                            Svoboda, Alex Kontsov                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             02:52         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="9493912"
+                data-artist="Jony"
+        data-title="Поэма"
+        data-img="/img/top/383292_small.jpg"
+                    data-duration="200"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Jony" loading="lazy" src="/img/top/383292_small.jpg">
+            <div class="idx13" data-id="9493912" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDkzLzkxMi85NDkzOTEyLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9493912-jony-poema"
+                   data-trackLink
+                   title="Песня исполнителя Jony - Поэма"
+                   class="idx1l">
+                    Поэма                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/jony" class="idx1k">
+                            Jony                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:20         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="9488262"
+                data-artist="MiyaGi, Эндшпиль"
+        data-title="Obrigado"
+        data-img="/img/top/257040_small.jpg"
+                    data-duration="180"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать MiyaGi, Эндшпиль" loading="lazy" src="/img/top/257040_small.jpg">
+            <div class="idx13" data-id="9488262" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDg4LzI2Mi85NDg4MjYyLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9488262-miyagi-endshpil-obrigado"
+                   data-trackLink
+                   title="Песня исполнителя MiyaGi, Эндшпиль - Obrigado"
+                   class="idx1l">
+                    Obrigado                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/miyagi эндшпиль" class="idx1k">
+                            MiyaGi, Эндшпиль                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:00         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="9496268"
+                data-artist="Xcho"
+        data-title="Зачарованная (Elyxo Remix)"
+        data-img="/img/top/342761_small.jpg"
+                    data-duration="417"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Xcho" loading="lazy" src="/img/top/342761_small.jpg">
+            <div class="idx13" data-id="9496268" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk2LzI2OC85NDk2MjY4Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9496268-xcho-zacharovannaya-elyxo-remix"
+                   data-trackLink
+                   title="Песня исполнителя Xcho - Зачарованная (Elyxo Remix)"
+                   class="idx1l">
+                    Зачарованная (Elyxo Remix)                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/xcho" class="idx1k">
+                            Xcho                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             06:57         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+
+
+        
+    
+            <li
+        class="idx9 "
+        data-id="8007318"
+                data-artist="Ava Max"
+        data-title="Don&#039;t Click Play"
+        data-img="/img/top/327871_small.jpg"
+                    data-duration="149"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Ava Max" loading="lazy" src="/img/top/327871_small.jpg">
+            <div class="idx13" data-id="8007318" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDgvMDA3LzMxOC84MDA3MzE4Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/8007318-ava-max-don-t-click-play"
+                   data-trackLink
+                   title="Песня исполнителя Ava Max - Don&#039;t Click Play"
+                   class="idx1l">
+                    Don&#039;t Click Play                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/ava max" class="idx1k">
+                            Ava Max                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             02:29         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+
+    
+    
+    
+        
+        
+    
+
+    </ul>
+</div>    </div>
+
+                            
+    <div class="idx3n idxd">
+        <div class="idxa idxc" ymTarget="genres-widget">
+            <div class="idx2k">
+                            <h2 class="idx29 idx16">
+                    <a class="widgetLink" href="/genres">Популярные жанры</a>
+                </h2>
+                        <a href="/genres" class="idx2m">Ещё</a>
+        </div>
+            <ul>
+                            <li>
+                    <a href="/genres/шансон" title="Шансон">Шансон</a>
+                </li>
+                            <li>
+                    <a href="/genres/rap" title="Зарубежный рэп">Зарубежный рэп</a>
+                </li>
+                            <li>
+                    <a href="/genres/russian-rap" title="Русский рэп">Русский рэп</a>
+                </li>
+                            <li>
+                    <a href="/genres/dance-house" title="Dance & House">Dance & House</a>
+                </li>
+                            <li>
+                    <a href="/genres/deep-house" title="Deep House">Deep House</a>
+                </li>
+                            <li>
+                    <a href="/genres/русский-deep-house" title="Русский Deep House">Русский Deep House</a>
+                </li>
+                            <li>
+                    <a href="/genres/electro-house" title="Electro-house">Electro-house</a>
+                </li>
+                            <li>
+                    <a href="/genres/hard-electro" title="Hard Electro">Hard Electro</a>
+                </li>
+                            <li>
+                    <a href="/genres/dream-house" title="Dream house">Dream house</a>
+                </li>
+                            <li>
+                    <a href="/genres/eurodance" title="Eurodance">Eurodance</a>
+                </li>
+                            <li>
+                    <a href="/genres/dubstep" title="Dubstep">Dubstep</a>
+                </li>
+                            <li>
+                    <a href="/genres/drum-bass" title="Drum & Bass">Drum & Bass</a>
+                </li>
+                            <li>
+                    <a href="/genres/trap" title="Trap">Trap</a>
+                </li>
+                            <li>
+                    <a href="/genres/hip-hop" title="Hip-hop">Hip-hop</a>
+                </li>
+                            <li>
+                    <a href="/genres/minimal-techno" title="Minimal Techno">Minimal Techno</a>
+                </li>
+                            <li>
+                    <a href="/genres/techno" title="Techno">Techno</a>
+                </li>
+                            <li>
+                    <a href="/genres/instrumental" title="Инструментальная музыка">Инструментальная музыка</a>
+                </li>
+                            <li>
+                    <a href="/genres/classical" title="Classical">Classical</a>
+                </li>
+                            <li>
+                    <a href="/genres/soul" title="Соул">Соул</a>
+                </li>
+                            <li>
+                    <a href="/genres/rnb" title="R'n'b">R'n'b</a>
+                </li>
+                            <li>
+                    <a href="/genres/metal" title="Metal">Metal</a>
+                </li>
+                            <li>
+                    <a href="/genres/industrial-metal" title="Industrial Metal">Industrial Metal</a>
+                </li>
+                            <li>
+                    <a href="/genres/русский-поп" title="Русский поп">Русский поп</a>
+                </li>
+                            <li>
+                    <a href="/genres/pop" title="Зарубежный поп">Зарубежный поп</a>
+                </li>
+                            <li>
+                    <a href="/genres/indie-pop" title="Indie Pop">Indie Pop</a>
+                </li>
+                            <li>
+                    <a href="/genres/electropop-disco" title="Electropop & Disco">Electropop & Disco</a>
+                </li>
+                            <li>
+                    <a href="/genres/nu-disco" title="Nu-disco">Nu-disco</a>
+                </li>
+                            <li>
+                    <a href="/genres/k-pop" title="K-pop">K-pop</a>
+                </li>
+                            <li>
+                    <a href="/genres/русский-рок" title="Русский рок">Русский рок</a>
+                </li>
+                            <li>
+                    <a href="/genres/rock" title="Зарубежный рок">Зарубежный рок</a>
+                </li>
+                            <li>
+                    <a href="/genres/indie-rock" title="Indie Rock">Indie Rock</a>
+                </li>
+                            <li>
+                    <a href="/genres/punk-rock" title="Punk Rock">Punk Rock</a>
+                </li>
+                            <li>
+                    <a href="/genres/hardcore" title="Hardcore">Hardcore</a>
+                </li>
+                            <li>
+                    <a href="/genres/rock-n-roll" title="Rock'n'roll">Rock'n'roll</a>
+                </li>
+                            <li>
+                    <a href="/genres/trance" title="Trance">Trance</a>
+                </li>
+                            <li>
+                    <a href="/genres/vocal-trance" title="Vocal Trance">Vocal Trance</a>
+                </li>
+                            <li>
+                    <a href="/genres/блюз" title="Блюз">Блюз</a>
+                </li>
+                            <li>
+                    <a href="/genres/джаз" title="Джаз">Джаз</a>
+                </li>
+                            <li>
+                    <a href="/genres/reggae" title="Reggae">Reggae</a>
+                </li>
+                            <li>
+                    <a href="/genres/alternative" title="Alternative">Alternative</a>
+                </li>
+                            <li>
+                    <a href="/genres/v-mashinu" title="В машину">В машину</a>
+                </li>
+                            <li>
+                    <a href="/genres/na-sms" title="Звуки на смс">Звуки на смс</a>
+                </li>
+                            <li>
+                    <a href="/genres/klubnye" title="Клубная Музыка">Клубная Музыка</a>
+                </li>
+                            <li>
+                    <a href="/genres/tancevalnaya" title="Танцевальная">Танцевальная</a>
+                </li>
+                            <li>
+                    <a href="/genres/electro-dance" title="Electro Dance">Electro Dance</a>
+                </li>
+                            <li>
+                    <a href="/genres/french" title="Французские новинки">Французские новинки</a>
+                </li>
+                            <li>
+                    <a href="/genres/аниме" title="Аниме">Аниме</a>
+                </li>
+                            <li>
+                    <a href="/genres/children" title="Детские песни">Детские песни</a>
+                </li>
+                    </ul>
+</div>
+    </div>
+    <div class="idx3n">
+        <div class="idxa">
+    <div class="idx2k">
+                                    <h2 class="idx29 idx16">
+                    <a class="widgetLink" href="https://w1.muzika.fun/playlist/new/новинки">Новые треки</a>
+                </h2>
+                                        <a href="https://w1.muzika.fun/playlist/new/новинки" class="idx2m">Ещё</a>
+            </div>
+    <ul class="unstyled idx8 favoriteConf">
+                            <li
+        class="idx9 "
+        data-id="9497612"
+                data-artist="Shami, lastmessage."
+        data-title="Молчание"
+        data-img="/img/collections/415452_small.jpg"
+                    data-duration="183"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Shami, lastmessage." loading="lazy" src="/img/collections/415452_small.jpg">
+            <div class="idx13" data-id="9497612" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk3LzYxMi85NDk3NjEyLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9497612-shami-lastmessage-molchanie"
+                   data-trackLink
+                   title="Песня исполнителя Shami, lastmessage. - Молчание"
+                   class="idx1l">
+                    Молчание                </a>
+                 —                                                             <a href="https://w1.muzika.fun/poisk/shami lastmessage" class="idx1k">
+                            Shami, lastmessage.                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:03         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9497015"
+                data-artist="Mosovich & Batrai"
+        data-title="Подними глаза"
+        data-img="/img/collections/362290_small.jpg"
+                    data-duration="140"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Mosovich & Batrai" loading="lazy" src="/img/collections/362290_small.jpg">
+            <div class="idx13" data-id="9497015" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk3LzAxNS85NDk3MDE1Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9497015-mosovich-batrai-podnimi-glaza"
+                   data-trackLink
+                   title="Песня исполнителя Mosovich & Batrai - Подними глаза"
+                   class="idx1l">
+                    Подними глаза                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/mosovich batrai" class="idx1k">
+                            Mosovich & Batrai                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             02:20         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9497005"
+                data-artist="Bakhtin"
+        data-title="Давай"
+        data-img="/img/collections/425667_small.jpg"
+                    data-duration="152"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Bakhtin" loading="lazy" src="/img/collections/425667_small.jpg">
+            <div class="idx13" data-id="9497005" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk3LzAwNS85NDk3MDA1Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9497005-bakhtin-davay"
+                   data-trackLink
+                   title="Песня исполнителя Bakhtin - Давай"
+                   class="idx1l">
+                    Давай                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/bakhtin" class="idx1k">
+                            Bakhtin                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             02:32         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9496194"
+                data-artist="Братья Поздняковы"
+        data-title="Море"
+        data-img="/img/collections/349236_small.jpg"
+                    data-duration="260"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Братья Поздняковы" loading="lazy" src="/img/collections/349236_small.jpg">
+            <div class="idx13" data-id="9496194" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk2LzE5NC85NDk2MTk0Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9496194-bratya-pozdnyakovy-more"
+                   data-trackLink
+                   title="Песня исполнителя Братья Поздняковы - Море"
+                   class="idx1l">
+                    Море                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/братья поздняковы" class="idx1k">
+                            Братья Поздняковы                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             04:20         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9493911"
+                data-artist="Jony"
+        data-title="Помню"
+        data-img="/img/albums/446604_small.jpg"
+                    data-duration="220"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Jony" loading="lazy" src="/img/albums/446604_small.jpg">
+            <div class="idx13" data-id="9493911" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDkzLzkxMS85NDkzOTExLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9493911-jony-pomnyu"
+                   data-trackLink
+                   title="Песня исполнителя Jony - Помню"
+                   class="idx1l">
+                    Помню                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/jony" class="idx1k">
+                            Jony                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:40         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9493932"
+                data-artist="Merab Amzoevi"
+        data-title="Трава у дома"
+        data-img="/img/collections/360194_small.jpg"
+                    data-duration="202"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Merab Amzoevi" loading="lazy" src="/img/collections/360194_small.jpg">
+            <div class="idx13" data-id="9493932" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDkzLzkzMi85NDkzOTMyLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9493932-merab-amzoevi-trava-u-doma"
+                   data-trackLink
+                   title="Песня исполнителя Merab Amzoevi - Трава у дома"
+                   class="idx1l">
+                    Трава у дома                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/merab amzoevi" class="idx1k">
+                            Merab Amzoevi                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:22         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9494107"
+                data-artist="Alisha"
+        data-title="Знаю тебя"
+        data-img="/img/collections/350883_small.jpg"
+                    data-duration="101"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Alisha" loading="lazy" src="/img/collections/350883_small.jpg">
+            <div class="idx13" data-id="9494107" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk0LzEwNy85NDk0MTA3Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9494107-alisha-znayu-tebya"
+                   data-trackLink
+                   title="Песня исполнителя Alisha - Знаю тебя"
+                   class="idx1l">
+                    Знаю тебя                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/alisha" class="idx1k">
+                            Alisha                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             01:41         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9494605"
+                data-artist="Султан Лагучев"
+        data-title="Цок цок"
+        data-img="/img/collections/378407_small.jpg"
+                    data-duration="141"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Султан Лагучев" loading="lazy" src="/img/collections/378407_small.jpg">
+            <div class="idx13" data-id="9494605" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk0LzYwNS85NDk0NjA1Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9494605-sultan-laguchev-cok-cok"
+                   data-trackLink
+                   title="Песня исполнителя Султан Лагучев - Цок цок"
+                   class="idx1l">
+                    Цок цок                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/султан лагучев" class="idx1k">
+                            Султан Лагучев                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             02:21         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9495232"
+                data-artist="Katy Perry"
+        data-title="Bandaids"
+        data-img="/img/collections/331606_small.jpg"
+                    data-duration="189"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать Katy Perry" loading="lazy" src="/img/collections/331606_small.jpg">
+            <div class="idx13" data-id="9495232" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDk1LzIzMi85NDk1MjMyLm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9495232-katy-perry-bandaids"
+                   data-trackLink
+                   title="Песня исполнителя Katy Perry - Bandaids"
+                   class="idx1l">
+                    Bandaids                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/katy perry" class="idx1k">
+                            Katy Perry                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:09         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+                            <li
+        class="idx9 "
+        data-id="9493956"
+                data-artist="10Age"
+        data-title="Вот уж вечер. Роса"
+        data-img="/img/collections/329434_small.jpg"
+                    data-duration="235"
+        >
+            <div class="idx1t">
+            <img data-src="/images/album.svg" alt="Слушать 10Age" loading="lazy" src="/img/collections/329434_small.jpg">
+            <div class="idx13" data-id="9493956" data-url="https://dl3s5.muzika.fun/aHR0cDovL2YubXAzcG9pc2submV0L21wMy8wMDkvNDkzLzk1Ni85NDkzOTU2Lm1wMw=="></div>
+        </div>
+                <div class="idx1j">
+                                                
+            <div>
+                <a href="https://w1.muzika.fun/tracks/9493956-10age-vot-uzh-vecher-rosa"
+                   data-trackLink
+                   title="Песня исполнителя 10Age - Вот уж вечер. Роса"
+                   class="idx1l">
+                    Вот уж вечер. Роса                </a>
+                 —                                                             <a href="https://w1.muzika.fun/artists/10age" class="idx1k">
+                            10Age                        </a>
+                                                </div>
+            </div>
+        
+    
+    
+    
+    
+    
+    
+    
+            <div class="idx1w">
+             03:55         </div>
+    
+            <div class="download" style="visibility: hidden">
+            <a class="dl"></a>
+        </div>
+    </li>
+
+            </ul>
+</div>    </div>
+    <div class="idx3o">
+        
+
+    
+    <div class="idxa">
+                                    <div class="idx2k">
+                                            <h2 class="idx29 idx16">
+                            <a class="widgetLink" href="/playlist/albums">Популярные альбомы</a>
+                        </h2>
+                                        <a href="/playlist/albums" class="idx2m">Ещё</a>
+                </div>
+                        <ul class="idxb ">
+                                        
+    
+<li data-collection_id="297631">
+    <a class="idx2f" href="/playlist/albums/turbosh neistovyj" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/albums/397214_medium.jpg" alt="Слушать Turbosh - Неистовый">
+        <span class="idx29">Turbosh - Неистовый</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="311440">
+    <a class="idx2f" href="/playlist/albums/gruppa puli dni zhizn brodyachaya" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/albums/416293_medium.jpg" alt="Слушать Группа Пули-Дни - Жизнь бродячая">
+        <span class="idx29">Группа Пули-Дни - Жизнь бродячая</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="312262">
+    <a class="idx2f" href="/playlist/albums/smaher toma pau" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/albums/422711_medium.jpg" alt="Слушать Sma$her - TOMA PAU">
+        <span class="idx29">Sma$her - TOMA PAU</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="313365">
+    <a class="idx2f" href="/playlist/albums/newdad altar" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/albums/428818_medium.jpg" alt="Слушать NewDad - Altar">
+        <span class="idx29">NewDad - Altar</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="316234">
+    <a class="idx2f" href="/playlist/albums/roki bezyshodnosttv" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/albums/444673_medium.jpg" alt="Слушать Роки - Безысходность.ТВ">
+        <span class="idx29">Роки - Безысходность.ТВ</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="316601">
+    <a class="idx2f" href="/playlist/albums/vladimir presnyakov schastlivchik" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/albums/445593_medium.jpg" alt="Слушать Владимир Пресняков - Счастливчик">
+        <span class="idx29">Владимир Пресняков - Счастливчик</span>
+    </a>
+</li>                            </ul>
+            </div>
+    </div>
+    <div class="idx3o">
+        
+
+    
+    <div class="idxa">
+                                    <div class="idx2k">
+                                            <h2 class="idx29 idx16">
+                            <a class="widgetLink" href="/artists">Популярные исполнители</a>
+                        </h2>
+                                        <a href="/artists" class="idx2m">Ещё</a>
+                </div>
+                        <ul class="idxb ">
+                                        
+    
+<li data-collection_id="316875">
+    <a class="idx2f idx32" href="/artists/mose" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/447707_medium.jpg" alt="Слушать Mose">
+        <span class="idx29">Mose</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="74034">
+    <a class="idx2f idx32" href="/artists/bushman" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/327411_medium.jpg" alt="Слушать Bushman">
+        <span class="idx29">Bushman</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="5590">
+    <a class="idx2f idx32" href="/artists/ahror usmonov" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/339288_medium.jpg" alt="Слушать Ахрор Усмонов (Ahror Usmonov)">
+        <span class="idx29">Ахрор Усмонов (Ahror Usmonov)</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="3427">
+    <a class="idx2f idx32" href="/artists/lola yuldasheva" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/375292_medium.jpg" alt="Слушать Lola Yuldasheva">
+        <span class="idx29">Lola Yuldasheva</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="316723">
+    <a class="idx2f idx32" href="/artists/david guetta teddy swims tones and i" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/445896_medium.jpg" alt="Слушать David Guetta, Teddy Swims, Tones And I">
+        <span class="idx29">David Guetta, Teddy Swims, Tones And I</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="131380">
+    <a class="idx2f idx32" href="/artists/алла рид" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/322457_medium.jpg" alt="Слушать Алла Рид (Alla Reed)">
+        <span class="idx29">Алла Рид (Alla Reed)</span>
+    </a>
+</li>                            </ul>
+            </div>
+    </div>
+    <div class="idx3o">
+        
+    
+        
+    <div class="idxa idx2i">
+                                    <div class="idx2k">
+                                            <h2 class="idx29 idx16">
+                            <a class="widgetLink" href="https://w1.muzika.fun/radio-online">Радио онлайн</a>
+                        </h2>
+                                        <a href="https://w1.muzika.fun/radio-online" class="idx2m">Ещё</a>
+                </div>
+                        <ul class="idxb idx2i">
+                                    <li class="idx9" data-href="https://cdn.pifm.ru/mp3" data-this-radio_id="1172"  data-radio_id="r-1172" >
+    <a class="idx2f" href="javascript:;">
+        <img data-src="/images/album.svg" loading="lazy" src="/img/radio/1172.jpg" alt="Слушать Пи FM"/>
+        <i></i>
+        <span class="idx29">Пи FM</span>
+    </a>
+</li>                                    <li class="idx9" data-href="https://stream06.pcradio.ru/rcm_deep_fm-med" data-this-radio_id="1176"  data-radio_id="r-1176" >
+    <a class="idx2f" href="javascript:;">
+        <img data-src="/images/album.svg" loading="lazy" src="/img/radio/377912_medium.jpg" alt="Слушать Radio [RCM] DEEP"/>
+        <i></i>
+        <span class="idx29">Radio [RCM] DEEP</span>
+    </a>
+</li>                                    <li class="idx9" data-href="https://misato.ru-hoster.com:8006/stream" data-this-radio_id="1636"  data-radio_id="r-1636" >
+    <a class="idx2f" href="javascript:;">
+        <img data-src="/images/album.svg" loading="lazy" src="/img/radio/1636.jpg" alt="Слушать Радио Super Dance"/>
+        <i></i>
+        <span class="idx29">Радио Super Dance</span>
+    </a>
+</li>                                    <li class="idx9" data-href="https://listen9.myradio24.com/78185" data-this-radio_id="1545"  data-radio_id="r-1545" >
+    <a class="idx2f" href="javascript:;">
+        <img data-src="/images/album.svg" loading="lazy" src="/img/radio/1545.jpg" alt="Слушать Радио Любимые хиты"/>
+        <i></i>
+        <span class="idx29">Радио Любимые хиты</span>
+    </a>
+</li>                                    <li class="idx9" data-href="https://ddos.radiotaraf.ro/8181/stream" data-this-radio_id="1014"  data-radio_id="r-1014" >
+    <a class="idx2f" href="javascript:;">
+        <img data-src="/images/album.svg" loading="lazy" src="/img/radio/317914_medium.jpg" alt="Слушать Radio Taraf"/>
+        <i></i>
+        <span class="idx29">Radio Taraf</span>
+    </a>
+</li>                                    <li class="idx9" data-href="https://online.radioletofm.ru/radioletofm" data-this-radio_id="1565"  data-radio_id="r-1565" >
+    <a class="idx2f" href="javascript:;">
+        <img data-src="/images/album.svg" loading="lazy" src="/img/radio/1565.jpg" alt="Слушать Радио Лето"/>
+        <i></i>
+        <span class="idx29">Радио Лето</span>
+    </a>
+</li>                            </ul>
+            </div>
+    </div>
+    <div class="idx3o">
+        
+
+    
+    <div class="idxa">
+                                    <div class="idx2k">
+                                            <h2 class="idx29 idx16">
+                            <a class="widgetLink" href="/playlist/new">Новинки</a>
+                        </h2>
+                                        <a href="/playlist/new" class="idx2m">Ещё</a>
+                </div>
+                        <ul class="idxb ">
+                                        
+    
+<li data-collection_id="5819">
+    <a class="idx2f idx32" href="/playlist/new/новинки и хиты недели" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/369694_medium.jpg" alt="Слушать Новинки и хиты недели">
+        <span class="idx29">Новинки и хиты недели</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="6391">
+    <a class="idx2f idx32" href="/playlist/new/новинки" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/317640_medium.jpg" alt="Слушать Новинки музыки 2025">
+        <span class="idx29">Новинки музыки 2025</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="6408">
+    <a class="idx2f idx32" href="/playlist/new/русские новинки" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/316799_medium.jpg" alt="Слушать Русские новинки 2024-2025">
+        <span class="idx29">Русские новинки 2024-2025</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="81636">
+    <a class="idx2f idx32" href="/playlist/new/зарубежные новинки" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/321951_medium.jpg" alt="Слушать Зарубежные новинки 2024-2025">
+        <span class="idx29">Зарубежные новинки 2024-2025</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="289461">
+    <a class="idx2f idx32" href="/playlist/new/громкие новинки месяца" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/442462_medium.jpg" alt="Слушать Громкие новинки месяца">
+        <span class="idx29">Громкие новинки месяца</span>
+    </a>
+</li>                                        
+    
+<li data-collection_id="128090">
+    <a class="idx2f idx32" href="/playlist/new/новинки 2017" >
+        <img data-src="/images/album.svg" loading="lazy" src="/img/collections/352600_medium.jpg" alt="Слушать Новинки 2017">
+        <span class="idx29">Новинки 2017</span>
+    </a>
+</li>                            </ul>
+            </div>
+    </div>
+
+
+
+
+
+</div>        </main>
+    
+    </div>
+</div>
+<footer ymTarget="footer">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="idxf">
+
+
+
+
+    <div class="idxw">
+        <div class="copyright">
+            <span>© «muzika.fun» 2025</span>
+
+
+        </div>
+        <div class="idx2y">По всем вопросам писать: <a href="mailto:muzika-fun@mail.ch">muzika-fun@mail.ch</a></div>
+    </div>
+    <div class="idx2x idxx">
+                    </div>
+    <div class="idxq"></div>
+</div></footer>
+
+
+<script>
+    var app = {"mobile":false,"isMobile":false,"environment":"build","isDwnld":false,"ajaxType":"html","authorized":false,"authorizPath":"\/user\/auth","excluded_types":{"0":"standup_komik_v_gorode","1":"standup_openmice","2":"standup_paramount","3":"standup_tnt","4":"standup_volya","5":"books","6":"musical","7":"festivals","8":"birthday","9":"instruments"},"counters":{"count":true,"yandex_counter_id":"70284271","yandex":{"enable":true,"id":70284271,"alternate_cdn":false},"googletagmanager_counter_id":"G-GZSK49J56X"},"application":"muzika.fun","user_id":null,"auth_provider":null,"auth_provider_id":null,"kafka_events":true}</script>
+
+<script type="text/javascript" src="/build/bundle-f24fb89d0ca5d219c15d.js"></script>
+<script src="https://yastatic.net/es5-shims/0.0.2/es5-shims.min.js"></script>
+<script src="https://yastatic.net/share2/share.js"></script>
+
+
+    
+    
+        
+                            
+                
+        
+
+        <!-- Yandex.Metrika counter -->
+        <script type="text/javascript" >
+            (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+            (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+            ym(70284271, "init", {
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true,
+                    webvisor:true
+            });
+        </script>
+        <noscript><div><img src="https://mc.yandex.ru/watch/70284271" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+        <!-- /Yandex.Metrika counter -->
+
+        
+        <script>
+            window.ya_global = {
+                reachGoal: function (idName = 'noname', params = {}, cb = () => {}) {
+                    window.ym(70284271, 'reachGoal', idName, params, cb);
+                }
+            }
+        </script>
+
+    
+
+
+    
+            <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-GZSK49J56X"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-GZSK49J56X');
+        </script>
+        <!-- Google tag -->
+    
+<!--LiveInternet counter-->
+    <script type="text/javascript">document.write("<a style='display:none' href='//www.liveinternet.ru/click' target=_blank><img src='//counter.yadro.ru/hit?t52.6;r" + escape(document.referrer) + ((typeof (screen) == "undefined") ? "" : ";s" + screen.width + "*" + screen.height + "*" + (screen.colorDepth ? screen.colorDepth : screen.pixelDepth)) + ";u" + escape(document.URL) + ";h" + escape(document.title.substring(0, 80)) + ";" + Math.random() + "' border=0 width=88 height=31 alt='' title='LiveInternet: показано число просмотров и посетителей за 24 часа'><\/a>")</script>
+<!--/LiveInternet-->
+
+<script type="text/javascript">var s = document.createElement('script');s.src = '//adverdata.net/0x200/04cde9ff880/0x2.js?t=' + Date.now();document.body.appendChild(s);</script>
+
+</body>
+</html>
